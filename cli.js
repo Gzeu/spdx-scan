@@ -12,6 +12,6 @@ try {
   console.error(`Error reading file: ${e.message}`);
   process.exit(1);
 }
-const r = analyze(raw);
+const r = analyze(raw || '');
 console.log(asJson ? formatJson(r) : formatText(r));
 if (strict && (r.items || []).some(f => f.level === 'high')) process.exit(1);
