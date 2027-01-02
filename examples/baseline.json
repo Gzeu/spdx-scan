@@ -1,0 +1,58 @@
+{
+  "tool": "spdx-scan",
+  "version": "1.0.0",
+  "summary": "Found 3 license declarations across 3 identifiers.",
+  "metrics": {
+    "declarations": 3,
+    "unique": 3,
+    "licenses": {
+      "MIT": 1,
+      "GPL-3.0-only": 1,
+      "UNLICENSED": 1
+    },
+    "findings": 2,
+    "bytes": 101,
+    "lines": 5,
+    "checksum": "d6fa38c2",
+    "score": 50,
+    "grade": "D",
+    "high": 2,
+    "warn": 0,
+    "info": 0
+  },
+  "score": 50,
+  "grade": "D",
+  "counts": {
+    "high": 2,
+    "warn": 0,
+    "info": 0
+  },
+  "items": [
+    {
+      "id": "COPYLEFT",
+      "level": "high",
+      "where": "GPL-3.0-only",
+      "message": "Copyleft license 'GPL-3.0-only' requires review"
+    },
+    {
+      "id": "UNLICENSED",
+      "level": "high",
+      "where": "UNLICENSED",
+      "message": "Missing or unresolved license identifier"
+    }
+  ],
+  "rules": [
+    {
+      "id": "COPYLEFT",
+      "level": "high",
+      "message": "Copyleft license 'GPL-3.0-only' requires review",
+      "fix": "Review GPL-3.0-only and align it with the documented COPYLEFT rule."
+    },
+    {
+      "id": "UNLICENSED",
+      "level": "high",
+      "message": "Missing or unresolved license identifier",
+      "fix": "Review UNLICENSED and align it with the documented UNLICENSED rule."
+    }
+  ]
+}
