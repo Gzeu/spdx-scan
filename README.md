@@ -68,3 +68,13 @@ npm test
 ## License
 
 MIT — see [LICENSE](LICENSE). Security policy: [SECURITY.md](SECURITY.md).
+## Architecture & system contract
+
+This repository uses the v2 modular system layout:
+
+- Pure pipeline: ingest → normalize → rules → score → report → baseline diff
+- Modules: `src/rules.js` (rule registry), `src/engine.js` (deterministic engine), `src/report.js` (formatters + diff), `src/core.js` (public facade)
+- CLI subcommands: `analyze`, `check`, `diff`, `fmt`, `init`, `help` with `--json`, `--strict`, `--format`, `--baseline`, `--max-lines`
+- Machine-readable reports: versioned JSON, text, Markdown and SARIF
+- Offline browser workbench with Analyze / Findings / Baseline / Report tabs sharing the same core as the CLI
+- Full design, data contract and test matrix: `ARCHITECTURE.md` and `docs/SPEC.md`
