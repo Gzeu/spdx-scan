@@ -4,24 +4,12 @@
   "description": "Scan source files or manifests for SPDX license identifiers and flag copyleft or unlicensed dependencies.",
   "type": "module",
   "private": true,
-  "license": "MIT",
+  "scripts": {
+    "test": "node --test",
+    "start": "node cli.js"
+  },
   "engines": {
     "node": ">=20"
   },
-  "bin": {
-    "cli.js": "cli.js"
-  },
-  "exports": {
-    ".": "./src/core.js",
-    "./rules": "./src/rules.js",
-    "./report": "./src/report.js"
-  },
-  "scripts": {
-    "test": "node --test",
-    "start": "node cli.js analyze examples/sample.txt",
-    "check": "node cli.js check examples/sample.txt --strict",
-    "diff": "node cli.js diff examples/baseline.json examples/sample.txt",
-    "fmt": "node cli.js fmt examples/sample.txt --format=md",
-    "init": "node cli.js init"
-  }
+  "license": "MIT"
 }
